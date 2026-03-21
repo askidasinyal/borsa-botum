@@ -2,7 +2,7 @@ name: Otomatik Borsa Tarayici
 
 on:
   schedule:
-    - cron: '*/30 * * * *' # Her 30 dakikada bir çalışır
+    - cron: '*/30 6-17 * * 1-5' # Her 30 dakikada bir çalışır
   workflow_dispatch: # İstediğin zaman manuel çalıştırmanı sağlar
 
 jobs:
