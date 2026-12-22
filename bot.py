@@ -12,8 +12,7 @@ import os
 # ==========================================
 # 🔧 TELEGRAM AYARLARI (GİTHUB KASASINDAN ÇEKİLİR)
 # ==========================================
-TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")
-TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
+
 TELEGRAM_AKTIF = True 
 
 # === TELEGRAM FOTOĞRAF GÖNDERME ===
